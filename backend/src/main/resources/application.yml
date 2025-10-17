@@ -1,0 +1,25 @@
+# Spring Boot Application Configuration
+spring:
+  application:
+    name: bvr-agent-kit-backend
+
+  # Database Configuration
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bvr_agent_kit
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  # JPA/Hibernate Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update  # Auto-create/update database tables from entity classes
+    show-sql: true      # Print SQL queries to console (helpful for learning)
+    properties:
+      hibernate:
+        format_sql: true  # Format SQL for readability
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+# Server Configuration
+server:
+  port: 8080
